@@ -43,3 +43,10 @@ powershell -ExecutionPolicy Bypass -File .\tests\smoke.ps1
 Floci stores IAM policies but does not enforce most of them, unlike real AWS. Alarms and metric filters are created,
 but whether Floci evaluates them depends on its CloudWatch support. Escalation also runs on every queue load,
 so the demo works even if the Step Functions timer does not fire.
+
+## About this repository
+This repository holds my individual contribution to the LeaveFlow team project (Cloud Computing & Cloud Security coursework): the Approval Workflow service, extracted with its full commit history (git subtree split) from the folder services/approval-service of the team repository https://github.com/seifeldeendev/LeaveFlow.
+
+- 12 of the 15 extracted commits are mine (GitHub: 3enany).
+- 3 commits are by my teammate Sohaila Taher: two fixes for running on Floci that she applied to all services (1ee0677: parse request bodies inside Lambda; f289710: verify tokens inside Lambda) and the removal of an empty evidence folder (9fd6b2f).
+- Some scripts read the shared Cognito settings from ../leave-request-service, so they run only inside the team repository.

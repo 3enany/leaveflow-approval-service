@@ -1,0 +1,3 @@
+# False positive: a deliberately invalid, made-up token used by the "forged token -> 401" security test.
+# It has no valid signature and grants no access. Later commits build it at run time instead.
+4aefa2f0499926c8486affbbdfa3f24ee1b93ba6:scripts/api-test.mjs:generic-api-key:87
